@@ -1,0 +1,324 @@
+/* header */
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.btn1 {
+    flex-direction: row-reverse;
+    width: 136px;
+}
+
+
+@media (max-width: 1352px) {
+
+    .logo,
+    .nav-link {
+        display: none;
+    }
+
+}
+
+/* heroSection */
+
+
+#heroSection {
+    display: flex;
+    flex-direction: column;
+    width: 96%;
+    /* justify-content: space-evenly;
+    align-items: center; */
+    /* height: 600px; */
+}
+
+#heroLeft {
+    width: auto;
+    height: auto;
+}
+
+#heroRight {
+    width: auto;
+    height: auto;
+}
+
+#heroSection h1 {
+    padding-top: 10px;
+}
+
+#heroLeft {
+    width: 80%;
+    height: 655px;
+}
+
+#heroRight {
+    width: 90%;
+    height: 465px;
+}
+
+.heroPlaceHoder button {
+    width: 345px;
+
+}
+
+#emailInput {
+    width: 345px;
+    height: 56px;
+    background: #F2F5F6;
+    border-radius: 4px;
+    border: none;
+    margin-right: 20px;
+}
+
+#heroLast {
+    width: 310px;
+    height: 45px;
+    margin-bottom: 10px;
+}
+
+#heroLast2 {
+    width: 310px;
+    height: 60px;
+}
+
+#heroLast2 img {
+    width: 24px;
+    height: 24px;
+}
+
+#heroRight img {
+    border-radius: 16px 16px 16px 16px;
+    width: 342px;
+    height: 342px;
+    display: flex;
+    margin-left: 13px;
+    margin-top: 50px;
+}
+
+@media (max-width: 1352px) {
+    #heroLast2 img {
+        width: 24px;
+        height: 24px;
+        margin-left: 0px;
+    }
+}
+
+/* cardSection */
+
+#cardSection {
+    display: flex;
+    flex-direction: column;
+}
+
+.card-one {
+    width: 342px;
+    height: 314px;
+}
+
+.card-two {
+    width: 342px;
+    height: 314px;
+    margin-top: 35px;
+}
+
+.card-three {
+    width: 342px;
+    height: 314px;
+    margin-top: 35px;
+}
+
+@media (max-width: 1352px) {
+
+    #cardSection {
+        margin-top: 0px;
+        /* margin-left: 13px; */
+    }
+
+}
+
+.text {
+    display: flex;
+    flex-direction: column-reverse;
+    margin-top: 55px;
+    margin-top: 145px;
+
+}
+
+.animationImg img {
+    width: 342px;
+    height: 342px;
+
+}
+
+.animationImg {
+    width: 316px;
+}
+
+.animationText {
+    display: flex;
+    flex-direction: column;
+    width: 298px;
+    /* height: 65px; */
+    /* margin-left: 10px; */
+    justify-content: flex-start;
+    /* margin-top: -135px; */
+    margin-right: 40px;
+
+}
+
+.animationText h1 {
+    font-size: 24px;
+    margin-top: 20px;
+
+}
+
+.onlyForImg img {
+    display: flex;
+    width: 44px;
+    height: 44px;
+            margin-top: 10px;
+}
+
+.animationText p {
+    color: #25292A;
+    font-size: 16px;
+            margin-top: 15px;
+}
+
+.lineImg {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 280px;
+    height: 8px;
+    margin-top: 20px;
+    
+        align-items: baseline;
+
+}
+
+
+
+.lineImg img {
+    rotate: 90deg;
+    width: 8px;
+    height: 43px;
+}
+
+#amimationSection {
+    margin-top: -60px;
+            margin-left: -12px;
+}
+
+/* mapSection */
+/* 
+
+  @media (max-width: 1352px) {
+ .forResponsive{
+    display: none;
+ }
+      
+
+  } */
+
+.mapHeader h1 {
+    font-size: 18px;
+
+}
+
+.forResponsive {
+    display: none;
+}
+
+.mapImg {
+    width: 536px;
+    height: 283px;
+}
+
+.mapTextArea {
+    width: 525px;
+    height: 172px;
+}
+
+
+.mapCenter {
+    width: 1200px;
+    height: 283px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+#mapSection {
+          width: 414px;
+    height: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 70px;
+}
+
+.mapHeader {
+            width: 365px;
+    height: 44px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.mapCenter {
+    width: 390px;
+    height: 416px;
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+
+#mapSection2 {
+    width: 100%;
+    height: 475px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.mapTextArea {
+    width: 345px;
+    height: 172px;
+}
+
+.mapImg {
+    width: 345px;
+    height: 188px;
+}
+
+.mapImg img {
+    width: 342px;
+    height: 180.5px;
+}
+
+.mapHeader img{
+    height: 32px;
+    width: 121px;
+}
+
+/* .mapTextArea img{
+        margin-top: 20px;
+} */
+
+.mapTextArea h1 {
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+.humanAvtar img{
+    display: none;
+}
