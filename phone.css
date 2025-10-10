@@ -44,12 +44,21 @@
 }
 
 #heroSection h1 {
-    padding-top: 10px;
+    padding-top: 20px;
+        font-size: 32px;
+}
+
+
+#heroLeft p {
+    font-size: 16px;
+    display: inline-block;
+    color: #51595A;
+    padding-bottom: 25px;
 }
 
 #heroLeft {
     width: 80%;
-    height: 655px;
+    height: 410px;
 }
 
 #heroRight {
@@ -58,13 +67,15 @@
 }
 
 .heroPlaceHoder button {
-    width: 345px;
+            width: 342px;
+        height: 48px;
+        margin-top: 10px;
 
 }
 
 #emailInput {
-    width: 345px;
-    height: 56px;
+            width: 342px;
+        height: 48px;
     background: #F2F5F6;
     border-radius: 4px;
     border: none;
@@ -109,6 +120,7 @@
 #cardSection {
     display: flex;
     flex-direction: column;
+    width: 100%;
 }
 
 .card-one {
@@ -177,13 +189,13 @@
     display: flex;
     width: 44px;
     height: 44px;
-            margin-top: 10px;
+    margin-top: 10px;
 }
 
 .animationText p {
     color: #25292A;
     font-size: 16px;
-            margin-top: 15px;
+    margin-top: 15px;
 }
 
 .lineImg {
@@ -193,8 +205,8 @@
     width: 280px;
     height: 8px;
     margin-top: 20px;
-    
-        align-items: baseline;
+
+    align-items: baseline;
 
 }
 
@@ -208,19 +220,9 @@
 
 #amimationSection {
     margin-top: -60px;
-            margin-left: -12px;
+    margin-left: -12px;
 }
 
-/* mapSection */
-/* 
-
-  @media (max-width: 1352px) {
- .forResponsive{
-    display: none;
- }
-      
-
-  } */
 
 .mapHeader h1 {
     font-size: 18px;
@@ -253,7 +255,7 @@
 }
 
 #mapSection {
-          width: 414px;
+    width: 375px;
     height: 24px;
     display: flex;
     flex-direction: column;
@@ -263,7 +265,7 @@
 }
 
 .mapHeader {
-            width: 365px;
+    width: 365px;
     height: 44px;
     display: flex;
     flex-direction: row;
@@ -305,7 +307,7 @@
     height: 180.5px;
 }
 
-.mapHeader img{
+.mapHeader img {
     height: 32px;
     width: 121px;
 }
@@ -319,6 +321,222 @@
     margin-top: 20px;
 }
 
-.humanAvtar img{
+.humanAvtar img {
     display: none;
+}
+
+
+
+#productSection {
+    width: 430px;
+    height: 605px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    background: #F2F5F6;
+    margin-top: -55px;
+}
+
+.productSectionHead {
+    width: 379px;
+    height: 52px;
+    color: #25292A;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 0px;
+    margin-bottom: 0px;
+
+
+}
+
+.productSectionHead h1 {
+    font-size: 24px;
+}
+
+.flipArrow {
+    background: #FFFFFF;
+    width: 32px;
+    height: 32px;
+    border-radius: 1000px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.flipArrowImg {
+    width: 72px;
+    height: 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.flipArrow img {
+    width: 20px;
+    height: 20px;
+}
+
+.productsContainer {
+    width: 366px;
+    height: 423px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.productImg {
+    width: 342px;
+    height: 423px;
+    background: #FFFFFF;
+    border-radius: 16px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    display: none;
+}
+
+.productImgR {
+    width: 342px;
+    height: 423px;
+    background: #FFFFFF;
+    border-radius: 16px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+}
+
+.forDisplayNone {
+    display: none;
+}
+
+.productMainImg {
+    margin-top: 25px;
+}
+
+.imgP {
+    width: 312px;
+    height: 63px;
+    margin-top: 10px;
+    display: none;
+
+}
+
+
+.imgPResponsive {
+    width: 312px;
+    height: 63px;
+    margin-top: 10px;
+}
+
+.imgPResponsive h1 {
+    font-size: 20px;
+    color: #25292A;
+    margin-bottom: 10px;
+}
+
+.imgPResponsive p {
+    font-size: 16px;
+    color: #51595A;
+}
+
+/* incomeSection */
+
+#incomeSectionContainer {
+    width: 100%;
+        height: 360px;
+    background: #F2F5F6;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.incomeSecHead {
+    width: 340px;
+        height: 31px;
+    background: #F2F5F6;
+    margin-bottom: 15px;
+}
+
+.incomeSecLine {
+    background: #F2F5F6;
+        width: 390px;
+    height: 24px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.mainIncomeSec {
+    width: 390px;
+        height: 165px;
+    display: flex;
+    background: #F2F5F6;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.incomeSecHead h1 {
+    font-size: 24px;
+}
+
+.incomeText {
+ display: none;
+    background: #F2F5F6;
+    width: 360px;
+    height: 174px;
+}
+
+.firstIncomeText {
+    background: #F2F5F6;
+ width: 335px;
+    height: 230px;
+}
+
+.incomeText img {
+width: 48px;
+height: 48px;
+}
+
+.firstIncomeText img {
+    width: 44px;
+    height: 44px;
+}
+
+.incomeText h1{
+      font-size: 19px;
+    color: #25292A;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+.firstIncomeText h1 {
+    font-size: 18px;
+    color: #25292A;
+    margin-top: 16px;
+    margin-bottom: 12px;
+}
+
+.incomeText p{
+    font-size: 16px;
+    color: #51595A;
+}
+
+.btn3{
+           width: 342px;
+        height: 48px;
+        border-radius: 244px;
+        background: #E65100;
+        color: #FFFFFF;
+        font-size: 16px;
+        border: none;
 }

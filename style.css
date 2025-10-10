@@ -4,10 +4,12 @@
     padding: 0px;
     box-sizing: border-box;
     font-family: sans-serif;
-    
-    
+
+
+
 }
-h1{
+
+h1 {
     color: #25292A;
 
 }
@@ -257,12 +259,12 @@ h1{
 }
 
 #amimationSection {
+    width: 100%;
+    height: 100%;
     display: flex;
     flex-direction: row;
     justify-content: space-evenly;
     align-items: center;
-    width: 100%;
-    height: 100%;
     margin-top: 10px;
 }
 
@@ -391,3 +393,303 @@ h1{
 
 }
 
+/* productSection */
+
+
+#productSection {
+    width: 100%;
+    height: 690px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    background: #F2F5F6;
+    margin-top: 70px;
+}
+
+.productSectionHead {
+    width: 1178px;
+    height: 52px;
+    color: #25292A;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: -10px;
+    margin-bottom: -20px;
+
+
+}
+
+.productSectionHead h1 {
+    font-size: 40px;
+}
+
+.flipArrow {
+    background: #FFFFFF;
+    width: 48px;
+    height: 48px;
+    border-radius: 1000px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.flipArrowImg {
+    width: 108px;
+    height: 48px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.productsContainer {
+    width: 1284px;
+    height: 487px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.productImg {
+    width: 360px;
+    height: 487px;
+    background: #FFFFFF;
+    border-radius: 16px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+}
+
+.productImgR {
+    width: 360px;
+    height: 487px;
+    background: #FFFFFF;
+    border-radius: 16px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+}
+
+.productMainImg {
+    margin-top: 25px;
+}
+
+.imgP {
+    width: 312px;
+    height: 63px;
+    margin-top: 10px;
+
+}
+
+.imgP h1 {
+    font-size: 20px;
+    color: #25292A;
+    margin-bottom: 10px;
+}
+
+.imgP p {
+    font-size: 16px;
+    color: #51595A;
+}
+
+.imgPResponsive {
+    width: 312px;
+    height: 63px;
+    margin-top: 10px;
+}
+
+.imgPResponsive h1 {
+    font-size: 20px;
+    color: #25292A;
+    margin-bottom: 10px;
+}
+
+.imgPResponsive p {
+    font-size: 16px;
+    color: #51595A;
+}
+
+/* incomeSection */
+
+#incomeSectionContainer {
+    width: 100%;
+    height: 520px;
+    background: #F2F5F6;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.incomeSecHead {
+    background: #F2F5F6;
+    width: 1095px;
+    height: 52px;
+}
+
+.incomeSecLine {
+    background: #F2F5F6;
+    width: 1353px;
+    height: 24px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.mainIncomeSec {
+    display: flex;
+    background: #F2F5F6;
+    width: 1150px;
+    height: 220px;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.incomeSecHead h1 {
+    font-size: 40px;
+}
+
+.incomeText {
+
+    background: #F2F5F6;
+    width: 360px;
+    height: 174px;
+}
+
+.firstIncomeText {
+    background: #F2F5F6;
+    width: 360px;
+    height: 174px;
+}
+
+.incomeText img {
+    width: 48px;
+    height: 48px;
+}
+
+.firstIncomeText img {
+    width: 48px;
+    height: 48px;
+}
+
+.incomeText h1 {
+    font-size: 19px;
+    color: #25292A;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+.firstIncomeText h1 {
+    font-size: 19px;
+    color: #25292A;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+
+.incomeText p {
+    font-size: 16px;
+    color: #51595A;
+}
+
+.firstIncomeText p {
+    font-size: 16px;
+    color: #51595A;
+}
+
+
+.btn3 {
+    width: 224px;
+    height: 56px;
+    border-radius: 244px;
+    background: #E65100;
+    color: #FFFFFF;
+    font-size: 18px;
+    border: none;
+}
+
+
+/* .mapHeader img, .forResponsive {
+  position: relative;
+  animation-name: myAnimation;
+  animation-duration: 20s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes myAnimation {
+  0% {
+    left: -100px;
+    top: 0px;
+  }
+  100% {
+    left: 100%; 
+    top: 0px;
+  }
+} */
+
+
+
+/* marketingCardSection */
+
+#marketingCard{
+    
+    height: 575px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.marketingCardMng{
+       width: 1128px; 
+    height: 484px; 
+    border-radius: 32px;
+      background: #F2F5F6;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.marketingCardText{
+    width: 607px;
+    height: 254px;
+}
+
+.marketingCardText h1{
+    font-size: 40px;
+    color: #25292A;
+        margin-top: 8px;
+    margin-bottom: 11px;
+
+}
+
+.marketingCardText p{
+    font-size: 18px;
+    color: #51595A;
+        margin-bottom: 47px;
+}
+
+.marketingCardText button{
+    width: 278px;
+    height: 56px;
+    color: #FFFFFF;
+    background: #0D9488;
+    border: none;
+    border-radius: 100px;
+     font-size: 18px;
+}
+
+
+.marketingCardImg{
+    width: 289px;
+    height: 406px;
+}
