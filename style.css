@@ -657,6 +657,7 @@ h1 {
     flex-direction: row;
     justify-content: space-around;
     align-items: center;
+     position: relative;
 }
 
 .marketingCardText{
@@ -675,7 +676,7 @@ h1 {
 .marketingCardText p{
     font-size: 18px;
     color: #51595A;
-        margin-bottom: 47px;
+        margin-bottom: 24px;
 }
 
 .marketingCardText button{
@@ -686,6 +687,7 @@ h1 {
     border: none;
     border-radius: 100px;
      font-size: 18px;
+    
 }
 
 
@@ -693,3 +695,31 @@ h1 {
     width: 289px;
     height: 406px;
 }
+
+.marketingTreeImg{
+    width: auto;
+    height: 89px;
+    display: flex;
+    flex-direction: column;   
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+
+.marketingTreeImg2{
+ 
+    width: 152px;
+    height: 152px;
+       position: absolute;
+    bottom: 3px;
+    right: 26%;
+}
+
+.marketingTreeImgForResponsive{
+    display: none;
+}
+
+.marketingTreeImg2ForResponsive{
+    display: none;
+}
+
